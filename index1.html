@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>For My Pattu ❤️</title>
+
+<style>
+
+body{
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:25px;
+}
+
+h1{
+color:#ff4d94;
+}
+
+p{
+font-size:20px;
+line-height:1.6;
+}
+
+button{
+padding:12px 30px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:#ff4d94;
+color:white;
+}
+
+img{
+width:300px;
+height:380px;
+object-fit:cover;
+border-radius:20px;
+}
+
+#page2{
+display:none;
+}
+
+#no{
+position:relative;
+}
+
+.heart{
+font-size:30px;
+}
+.love{
+height:70vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.love h2{
+font-size:40px;
+color:#ff4d94;
+}
+
+.love p{
+font-size:25px;
+}
+</style>
+
+</head>
+
+
+<body>
+
+
+<div id="page1">
+
+<h1>Happy Girlfriend Day Pattu ❤️</h1>
+
+<p>
+
+Hi Ammu 🤍🧿<br><br>
+
+Indha small surprise unakkaaga dha maa 😚<br>
+
+Nee en life la romba special person 🤍<br>
+
+Un smile, un care ellame enaku romba precious 😫🙈<br><br>
+
+Eppovume happy ah iru Pattu 🫶🏻<br>
+
+Love you maa ❤️😚
+
+</p>
+
+
+<h2>Do you love me? 🙈🤍</h2>
+
+
+<button onclick="yes()">Yes ❤️</button>
+
+<button id="no" onclick="no()">No 😁</button>
+
+
+<p id="reply"></p>
+
+
+</div>
+
+
+
+<div id="page2">
+
+<h1>Our Memories ❤️🧿</h1>
+
+
+<img id="photo" src="photo1.jpg">
+
+
+<p id="msg">
+
+Indha moment enaku romba special 🤍😚
+
+</p>
+
+
+<button onclick="next()">Next ❤️</button>
+
+
+</div>
+
+
+
+<script>
+
+
+function yes(){
+
+document.getElementById("page1").style.display="none";
+
+document.getElementById("page2").style.display="block";
+
+}
+
+
+
+function no(){
+
+document.getElementById("reply").innerHTML=
+"😫🙈 No illa Pattu... Yes click pannu 🤍🧿😚";
+
+let btn=document.getElementById("no");
+
+btn.style.left=Math.random()*200-100+"px";
+
+btn.style.top=Math.random()*100-50+"px";
+
+}
+
+
+
+let i=0;
+
+
+let photos=[
+
+"photo1.jpg",
+"photo2.jpg",
+"photo3.jpg",
+"photo4.jpg",
+"photo5.jpg"
+
+];
+
+
+let msgs=[
+
+"🤍 First memory... always special",
+
+"😚 Un smile dha en favourite",
+
+"🧿 Every moment with you is precious",
+
+"🙈 Always stay happy Pattu",
+
+"❤️ Love you forever Ammu"
+
+];
+
+
+function next(){
+
+i++;
+
+if(i>=photos.length){
+
+document.getElementById("photo").style.display="none";
+document.getElementById("msg").innerHTML=
+`
+<div class="love">
+
+<h1>🤍🧿</h1>
+
+<h2>Lovee youu as always muu 🤍🧿😩😚</h2>
+
+<p>
+Forever my Pattu ❤️<br>
+Always be happy maa 🙈🤍
+</p>
+
+</div>
+`;
+
+return;
+
+}
+
+
+document.getElementById("photo").src=photos[i];
+
+document.getElementById("msg").innerHTML=msgs[i];
+
+}
+
+</script>
+
+
+</body>
+
+</html>
